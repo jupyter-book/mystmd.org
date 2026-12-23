@@ -151,6 +151,11 @@
       "permanent": false
     },
     {
+      "source": "/guide/integrating-jupyter",
+      "destination": "https://mystmd.org/guide/in-page-execution",
+      "permanent": true
+    },
+    {
       "source": "/docs/mystjs",
       "destination": "https://mystmd.org/guide",
       "permanent": false
